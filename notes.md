@@ -10,3 +10,4 @@
 - 2026-11-25 · read the pump.fun docs
 - 2026-11-26 · bump deps
 - 2026-11-27 · api returned 429, added backoff
+- 2026-11-28 · ponytail the funding flow
