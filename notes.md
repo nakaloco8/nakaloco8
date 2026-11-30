@@ -11,3 +11,4 @@
 - 2026-11-26 · bump deps
 - 2026-11-27 · api returned 429, added backoff
 - 2026-11-28 · ponytail the funding flow
+- 2026-11-29 · reviewed the create flow
