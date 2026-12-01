@@ -13,3 +13,4 @@
 - 2026-11-28 · ponytail the funding flow
 - 2026-11-29 · reviewed the create flow
 - 2026-11-30 · tidy the wallet list
+- 2026-12-01 · ponytail the funding flow
