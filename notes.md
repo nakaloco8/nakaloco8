@@ -15,3 +15,4 @@
 - 2026-11-30 · tidy the wallet list
 - 2026-12-01 · ponytail the funding flow
 - 2026-12-02 · cache the pair list
+- 2026-12-03 · rpc was flaky, swapped endpoint
