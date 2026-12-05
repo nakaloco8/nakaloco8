@@ -16,3 +16,4 @@
 - 2026-12-01 · ponytail the funding flow
 - 2026-12-02 · cache the pair list
 - 2026-12-03 · rpc was flaky, swapped endpoint
+- 2026-12-04 · log the day
